@@ -10,3 +10,5 @@
 У налаштуваннях світу ви побачите функцію експорту. Просто натисніть і виберіть папку. Після чого там з'явиться ваш світ у .mcworld
 ___
 ![](https://uzvarua.github.io/Forestry_NPC_number_42/mobile-export-world_2.jpeg)
+***
+![](https://uzvarua.github.io/Forestry_NPC_number_42/1664186889_osen.jpeg)
